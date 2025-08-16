@@ -1,0 +1,188 @@
+/* Reset and base */
+* {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: url("https://png.pngtree.com/thumb_back/fh260/background/20230412/pngtree-medical-blue-medical-equipment-background-image_2363148.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #374151;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 16px 64px;
+    /* Overlay for subtle darkening */
+    position: relative;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+  }
+  main {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 16px;
+    padding: 24px 32px 48px;
+    box-shadow: 0 12px 28px rgb(0 0 0 / 0.15);
+  }
+  h1, h2 {
+    font-weight: 800;
+    color: #111827;
+  }
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 0.25rem;
+  }
+  h2 {
+    margin-top: 48px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #10b981;
+    padding-bottom: 8px;
+    font-size: 1.75rem;
+  }
+  p.subtitle {
+    color: #4b5563;
+    font-size: 1.125rem;
+    margin-bottom: 40px;
+    max-width: 600px;
+  }
+  
+  /* Card style for form */
+  .form-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgb(16 185 129 / 0.15);
+    padding: 32px 32px 48px;
+    margin-bottom: 32px;
+  }
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #111827;
+  }
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #374151;
+    transition: border-color 0.2s ease;
+  }
+  input[type="text"]:focus,
+  input[type="number"]:focus,
+  input[type="date"]:focus,
+  select:focus {
+    outline: none;
+    border-color: #10b981;
+    box-shadow: 0 0 6px #10b981aa;
+  }
+  .form-group {
+    margin-bottom: 24px;
+  }
+  .form-inline-group {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .form-inline-group > .form-group {
+    flex: 1 1 220px;
+  }
+  .submit-btn {
+    background: #10b981;
+    color: white;
+    font-weight: 700;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.125rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+  }
+  .submit-btn:hover,
+  .submit-btn:focus {
+    background: #059669;
+  }
+  .symptoms-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 12px 24px;
+    margin-top: 8px;
+    margin-bottom: 32px;
+  }
+  .symptom-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .symptom-checkbox input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+  }
+  .symptom-checkbox label {
+    margin: 0;
+    cursor: pointer;
+    font-weight: 500;
+    user-select: none;
+  }
+  /* Result section */
+  .result-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.05);
+    padding: 32px 32px 40px;
+  }
+  .result-container h2 {
+    margin-top: 0;
+  }
+  .result-row {
+    margin-bottom: 20px;
+  }
+  strong {
+    color: #065f46; /* dark green */
+  }
+  .med-list,
+  .test-list {
+    list-style-type: disc;
+    padding-left: 24px;
+    color: #374151;
+  }
+  .pdf-btn {
+    margin-top: 24px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 36px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .pdf-btn:hover,
+  .pdf-btn:focus {
+    background: #1d4ed8;
+  }
+  
+  /* Responsive */
+  @media (max-width: 640px) {
+    h1 {
+      font-size: 2rem;
+    }
+    .form-inline-group {
+      flex-direction: column;
+    }
+  }
+  
